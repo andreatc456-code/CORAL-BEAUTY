@@ -1,4 +1,4 @@
-rules_version = '2';
+git add README.mdgit add README.mdrules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     function signedIn() {
